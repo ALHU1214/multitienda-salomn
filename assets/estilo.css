@@ -286,3 +286,18 @@ a.etiqueta:hover{background:var(--amarillo)}
 @media(min-width:900px){.flota{transition:bottom .25s}.en-portada .flota{opacity:1;visibility:visible}.en-portada .flota.wa{bottom:72px}.en-portada .flota.tel{bottom:140px}} /* en la portada, por encima de la franja */
 .texto-legal{padding:clamp(36px,6vw,70px) var(--margen);max-width:820px}
 .texto-legal h1{font-size:clamp(38px,8vw,64px)}.texto-legal h2{font-size:26px;margin-top:32px}.texto-legal p{margin-top:12px}
+.texto-legal table{width:100%;border-collapse:collapse;margin-top:16px;font-size:15px}.texto-legal th,.texto-legal td{text-align:left;vertical-align:top;padding:9px 12px 9px 0;border-bottom:1px solid #ccc;overflow-wrap:anywhere}
+@media(max-width:620px){.texto-legal thead{display:none}.texto-legal tr{display:block;border-bottom:1px solid #ccc;padding:10px 0}.texto-legal td{display:block;border:0;padding:0}.texto-legal td:first-child{font-weight:700}}
+@media(min-width:621px){.texto-legal td:first-child{white-space:nowrap}}
+
+/* permiso de cookies: aceptar y rechazar, iguales. Los botones flotantes se apartan mientras está abierto */
+.cookies{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--blanco);color:var(--negro);padding:16px var(--margen) calc(16px + env(safe-area-inset-bottom));font-size:15px;line-height:1.45;border-top:4px solid var(--amarillo);box-shadow:0 -6px 26px rgba(0,0,0,.35);max-height:80vh;overflow:auto}
+.cookies[hidden]{display:none}
+.cookies .titulo{font-weight:800;font-size:17px;margin-bottom:4px}
+.cookies details{margin-top:4px}.cookies summary{display:inline-block;cursor:pointer;padding:8px 0;font-weight:600;text-decoration:underline;text-underline-offset:3px;list-style:none}.cookies summary::-webkit-details-marker{display:none}.cookies details p{padding-bottom:6px;overflow-wrap:anywhere}
+.cookies .botones{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+.cookies .boton,.ria-pag .cookies .boton{min-height:48px;font-size:16px;border-radius:4px;background:var(--negro);border-color:var(--negro);color:var(--blanco)}
+.cookies .boton:hover,.ria-pag .cookies .boton:hover{background:var(--amarillo);border-color:var(--amarillo);color:var(--negro)}
+.con-cookies .flota{opacity:0;visibility:hidden}
+.abre-cookies{background:none;border:0;padding:10px 0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
+@media(min-width:700px){.cookies{left:auto;right:20px;bottom:73px;width:400px;padding:16px 22px 20px;border-radius:4px}}
